@@ -1,0 +1,27 @@
+"""项目路径与默认参数配置。"""
+
+from pathlib import Path
+
+# 项目根目录（demo_project）
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+DEFAULT_INPUT_DIR = PROJECT_ROOT / "data" / "raw"
+DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "output"
+DEFAULT_PLOTS_DIR = DEFAULT_OUTPUT_DIR / "plots"
+DEFAULT_REPORTS_DIR = DEFAULT_OUTPUT_DIR / "reports"
+DEFAULT_LOG_DIR = PROJECT_ROOT / "logs"
+DEFAULT_LOG_FILE = DEFAULT_LOG_DIR / "app.log"
+
+# 清洗
+IQR_MULTIPLIER = 1.5
+CATEGORICAL_FILL_VALUE = "未知"
+
+# 可视化
+CHART_DPI = 100
+CHART_FIGSIZE = (10, 6)
+CATEGORICAL_MAX_CARDINALITY = 20
+CATEGORICAL_BAR_TOP_N = 15
+CORRELATION_MAX_COLUMNS = 15
+
+# Excel 导出；None 表示不截断
+MAX_ROWS_EXCEL = None
